@@ -68,7 +68,7 @@ We're always on the lookout for sharp IT people. If that's you, say hej: **[pink
 
 *(psst — open your browser dev console on [pinksky.dk](https://pinksky.dk) 👀)*
 
-**Get in touch:** [hej@pinksky.dk](mailto:hej@pinksky.dk) · +45 28 74 11 60 · Herning, Midtjylland, Denmark
+**Get in touch:** [hej@pinksky.dk](mailto:hej@pinksky.dk) · +45 77 11 11 77 · Herning, Midtjylland, Denmark
 
 [![Website](https://img.shields.io/badge/pinksky.dk-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pinksky.dk)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/pinksky-dk/)
